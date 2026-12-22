@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ruko</string>
+    <string name="accessibility_service_label">Ruko Focus Gate</string>
+    <string name="accessibility_service_description">Detects only which app you opened so Ruko can show a calm Friction Gate pause before distracting apps. Zero screen text is read. Zero data leaves your device.</string>
+</resources>
